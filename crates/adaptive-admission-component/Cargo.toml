@@ -13,4 +13,4 @@ crate-type = ["cdylib", "rlib"]
 
 [dependencies]
 adaptive-admission-core = { path = "../adaptive-admission-core" }
-wit-bindgen = "=0.63.0"
+wit-bindgen = "=0.64.1"
